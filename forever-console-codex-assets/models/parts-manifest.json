@@ -1,0 +1,187 @@
+{
+  "referenceModel": "forever-console-reference.glb",
+  "modelUnits": "meters",
+  "separateAssetIssue": "Each exported body is centered about its own origin; no preserved world placement. Reconstruct assembly transforms explicitly.",
+  "parts": [
+    {
+      "file": "action-buttons.glb",
+      "sourceFile": "action buttons.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.022003,
+        0.001,
+        0.022003
+      ]
+    },
+    {
+      "file": "back.glb",
+      "sourceFile": "back.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.208008,
+        0.0015,
+        0.095123
+      ]
+    },
+    {
+      "file": "battery.glb",
+      "sourceFile": "battery.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.077011,
+        0.007,
+        0.016022
+      ]
+    },
+    {
+      "file": "compute-cartridge.glb",
+      "sourceFile": "computer cartridge.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.134003,
+        0.007,
+        0.03302
+      ]
+    },
+    {
+      "file": "d-pad.glb",
+      "sourceFile": "D pad.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.020004,
+        0.001,
+        0.019989
+      ]
+    },
+    {
+      "file": "display-housing.glb",
+      "sourceFile": "display housig.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.230011,
+        0.006,
+        0.099976
+      ]
+    },
+    {
+      "file": "faceplate.glb",
+      "sourceFile": "face plate.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.221863,
+        0.002,
+        0.089887
+      ]
+    },
+    {
+      "file": "function-button.glb",
+      "sourceFile": "function btn.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.009995,
+        0.001,
+        0.003998
+      ]
+    },
+    {
+      "file": "guide-tracks.glb",
+      "sourceFile": "guide tracks.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.181,
+        0.0015,
+        0.030975
+      ]
+    },
+    {
+      "file": "home-button.glb",
+      "sourceFile": "home.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.009003,
+        0.001,
+        0.009003
+      ]
+    },
+    {
+      "file": "left-joystick.glb",
+      "sourceFile": "left joystick.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.020004,
+        0.003,
+        0.019989
+      ]
+    },
+    {
+      "file": "main-chassis.glb",
+      "sourceFile": "main body.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.229996,
+        0.013,
+        0.104004
+      ]
+    },
+    {
+      "file": "menu-button.glb",
+      "sourceFile": "menu btn.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.009995,
+        0.001,
+        0.003998
+      ]
+    },
+    {
+      "file": "rear-panel.glb",
+      "sourceFile": "rear panel.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.164368,
+        0.001,
+        0.070007
+      ]
+    },
+    {
+      "file": "right-joystick.glb",
+      "sourceFile": "right jystick.glb",
+      "meshes": 2,
+      "dimensionsMeters": [
+        0.019989,
+        0.003,
+        0.019989
+      ]
+    },
+    {
+      "file": "sliding-bracket.glb",
+      "sourceFile": "slidinng bracket.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.181549,
+        0.003257,
+        0.018066
+      ]
+    },
+    {
+      "file": "storage.glb",
+      "sourceFile": "storage.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.04747,
+        0.007,
+        0.016022
+      ]
+    },
+    {
+      "file": "touchscreen.glb",
+      "sourceFile": "touchscreen panel.glb",
+      "meshes": 1,
+      "dimensionsMeters": [
+        0.209991,
+        0.003,
+        0.079987
+      ]
+    }
+  ]
+}
